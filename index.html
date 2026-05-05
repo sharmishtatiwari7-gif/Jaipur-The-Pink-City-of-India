@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaipur - The Pink City of India</title>
+    <style>
+        :root {
+            --pink-primary: #efa0a0;
+            --pink-dark: #d48484;
+            --royal-gold: #d4af37;
+            --text-dark: #333;
+            --bg-light: #fff5f5;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+        }
+
+        header {
+            background-color: var(--pink-primary);
+            background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: -50px auto 50px;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+            color: var(--pink-dark);
+            border-bottom: 2px solid var(--pink-primary);
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid #eee;
+            padding: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--pink-primary);
+        }
+
+        .quote {
+            font-style: italic;
+            font-size: 1.4rem;
+            text-align: center;
+            color: #555;
+            margin: 40px 0;
+            padding: 20px;
+            border-left: 5px solid var(--pink-primary);
+            background: #fffafa;
+        }
+
+        .highlight-box {
+            background-color: var(--pink-primary);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #333;
+            color: white;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.2rem; }
+            .container { margin: 0; border-radius: 0; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Jaipur: The Pink City</h1>
+        <p>A beautiful journey into India’s royal past</p>
+    </header>
+
+    <div class="container">
+        
+        <section>
+            <h2 class="section-title">Why the "Pink City"?</h2>
+            <p>In the year <strong>1876</strong>, Jaipur was painted pink to welcome the Prince of Wales. In Rajasthani culture, the color pink represents <strong>hospitality</strong>. Since then, the city has maintained this tradition, making it one of the most unique urban landscapes in the world.</p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Famous Tourist Landmarks</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>🏰 Amer Fort</h3>
+                    <p>Built high on a hill, it showcases the royal lifestyle of Rajput kings and stunning artistic elements.</p>
+                </div>
+                <div class="card">
+                    <h3>🌬️ Hawa Mahal</h3>
+                    <p>The "Palace of Winds" features 953 small windows (Jharokhas) designed to keep the palace cool.</p>
+                </div>
+                <div class="card">
+                    <h3>👑 City Palace</h3>
+                    <p>Located in the heart of the city, it is a stunning fusion of Rajasthani and Mughal architecture.</p>
+                </div>
+                <div class="card">
+                    <h3>🔭 Jantar Mantar</h3>
+                    <p>A UNESCO World Heritage site and astronomical observatory built to study time and space.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="quote">
+            "Jaipur is not just a city, it is a beautiful journey into India’s royal past."
+        </div>
+
+        <section>
+            <h2 class="section-title">Culture & Traditions</h2>
+            <p>Jaipur is vibrant with traditional dresses, folk music, and Ghoomar dance. The local culture is a living reflection of Indian heritage. Tourists particularly love the local delicacies:</p>
+            <ul>
+                <li><strong>Dal Baati Churma:</strong> The signature Rajasthani meal.</li>
+                <li><strong>Ghewar:</strong> A delicious disc-shaped sweet cake.</li>
+            </ul>
+        </section>
+
+        <section class="highlight-box">
+            <h3>Science & Mathematics</h3>
+            <p>Jaipur was one of India's first <strong>planned cities</strong>. The Jantar Mantar observatory uses solar principles to calculate time with incredible accuracy, based on Earth's rotation and the 24-hour cycle.</p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Conclusion</h2>
+            <p>Jaipur is a perfect blend of history and modern life. From its founding by <strong>Maharaja Sawai Jai Singh II</strong> to its status as a global tourism hub, it truly represents the pride of India.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Jaipur Tourism Project | Built for the World</p>
+    </footer>
+
+</body>
+</html>
